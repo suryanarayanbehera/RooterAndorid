@@ -26,12 +26,12 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 5)
-	public void RegaltosRecordedStreamPro5() throws InterruptedException, MalformedURLException {
+    @Test(priority = 1)
+	public void RegaltosRecordedStreamPro1() throws InterruptedException, MalformedURLException {
    
 		
     	OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Regaltos");
 		System.out.println("TC03- Type regaltos in search");
@@ -49,13 +49,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
     
     
-    @Test(priority = 6)
+    @Test(priority = 2)
     
-	public void SoulZerefRecordedStreamPro6() throws InterruptedException, MalformedURLException  {
+	public void SoulZerefRecordedStreamPro2() throws InterruptedException, MalformedURLException  {
 
 		
     	OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Zeref");
 		System.out.println("TC03- Type Zeref in search");
@@ -70,12 +70,12 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 7)
- 	public void Bit8GoldyRecordedStreamPro7() throws InterruptedException, MalformedURLException {
+    @Test(priority = 3)
+ 	public void Bit8GoldyRecordedStreamPro3() throws InterruptedException, MalformedURLException {
       
 		
     	OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit Goldy");
 		System.out.println("TC03- Type 8bit goldy in search");
@@ -91,14 +91,14 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         
     
     
-    @Test(priority = 8)
+    @Test(priority = 4)
     
-   	public void ScoutOPRecordedStreamPro8() throws InterruptedException, MalformedURLException {
+   	public void ScoutOPRecordedStreamPro4() throws InterruptedException, MalformedURLException {
     
  
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("DJ RUTURAJ LIVE");
    		System.out.println("TC03- Type RUTURAJ DJ in search");
@@ -115,12 +115,12 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 9)
-   	public void Mamba8bitRecordedstreamPro9() throws InterruptedException, MalformedURLException  {
+    @Test(priority = 5)
+   	public void Mamba8bitRecordedstreamPro5() throws InterruptedException, MalformedURLException  {
    
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit mamba");
    		System.out.println("TC03- Type 8bit mamba in search");
@@ -137,13 +137,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 10)
+    @Test(priority = 6)
     
-   	public void Rusherw0w8bitRecordedstreampro10() throws InterruptedException, MalformedURLException {
+   	public void Rusherw0w8bitRecordedstreampro6() throws InterruptedException, MalformedURLException {
    
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit rusherwow");
    		System.out.println("TC03- Type 8bit rusherwow in search");
@@ -159,13 +159,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 11)
+    @Test(priority = 7)
     
-   	public void Binks698bitRecordedStreamPro11() throws InterruptedException, MalformedURLException {
+   	public void Binks698bitRecordedStreamPro7() throws InterruptedException, MalformedURLException {
   
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bink 8bit");
    		System.out.println("TC03- Type 8bit Binks 69 in search");
@@ -182,13 +182,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
    
-    @Test(priority = 12)
+    @Test(priority = 8)
     
-   	public void SoulViperRecordedStreamPro12() throws InterruptedException, MalformedURLException {
+   	public void SoulViperRecordedStreamPro8() throws InterruptedException, MalformedURLException {
  
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("SouL Viper");
    		System.out.println("TC03- Type soul viper in search");
@@ -204,13 +204,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 13)
+    @Test(priority = 9)
     
-   	public void SoulSidRecordedStreamPro13() throws InterruptedException, MalformedURLException  {
+   	public void SoulSidRecordedStreamPro9() throws InterruptedException, MalformedURLException  {
   
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("SouL sid");
    		System.out.println("TC03- Type soul sid in search");
@@ -228,13 +228,13 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     
     
-    @Test(priority = 14)
-   	public void SoulOxyRecordedStreamPro14() throws InterruptedException, MalformedURLException  {
+    @Test(priority = 10)
+   	public void SoulOxyRecordedStreamPro10() throws InterruptedException, MalformedURLException  {
    
    		
     	OpenSearch();
    		Thread.sleep(1000);
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		Thread.sleep(1000);
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("soul oxy");
@@ -263,7 +263,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit HeadFlicker");
    		System.out.println("TC03- Type 8bitHeadFlicker in search");
@@ -285,7 +285,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
   
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("RA esports");
    		System.out.println("TC03- Type RA esports in search");
@@ -313,7 +313,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Rawsome");
    		System.out.println("TC03- Type Rawsome in search");
@@ -336,7 +336,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
    		
 //    	OpenSearch();
-//   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+//   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 //   		System.out.println("TC02- Click on search box");
 //   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Zainab");
 //   		System.out.println("TC03- Type Zainab in search");
@@ -359,7 +359,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
    		
     	OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit mafia");
    		System.out.println("TC03- Type 8bit mafia in search");
@@ -383,7 +383,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 //   		"/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
 //   		System.out.println("TC01- Open Search");
 //   		Thread.sleep(1000);
-//   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+//   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 //   		System.out.println("TC02- Click on search box");
 //   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("RA esports");
 //   		System.out.println("TC03- Type RA esports in search");
@@ -431,7 +431,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 //   		"/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
 //   		System.out.println("TC01- Open Search");
 //   		Thread.sleep(1000);
-//   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+//   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 //   		System.out.println("TC02- Click on search box");
 //   		Thread.sleep(1000);
 //   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Regaltos");
@@ -469,7 +469,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
 		
 	        OpenSearch();
-			clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+			clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 			System.out.println("TC02- Click on search box");
 	         Thread.sleep(1000);
 			(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Regaltos");
@@ -593,7 +593,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
        
  		
         OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bit Rebel");
  		System.out.println("TC03- Type 8bit Rebel in search");
@@ -614,7 +614,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         
   		
         OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Keizer");
   		System.out.println("TC03- Type Kaizer in search");
@@ -635,7 +635,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
     		
     	    OpenSearch();
-    		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+    		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
     		System.out.println("TC02- Click on search box");
     		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Upthrust Esports");
     		System.out.println("TC03- Type Upthrust Esports in search");
@@ -657,7 +657,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  	public void GamersFleetRecordedStreamPro25() throws InterruptedException, MalformedURLException  {
  		
         OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GamersFleet");
  		System.out.println("TC03- Type GamersFleet in search");
@@ -678,7 +678,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         
   		
         OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("NIGHTMARE ESPORTS");
   		System.out.println("TC03- Type NIGHTMARE ESPORTS in search");
@@ -699,7 +699,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
     
     		
     	    OpenSearch();
-    		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+    		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
     		System.out.println("TC02- Click on search box");
     		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Lidoma Asia | Bahasa");
     		System.out.println("TC03- Type Lidoma Asia bahasa in search");
@@ -721,7 +721,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  		
         OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Lidoma Asia ");
  		System.out.println("TC03- Type Lidoma Asia in search");
@@ -743,7 +743,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         
   		
         OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Pitaji Playz");
   		System.out.println("TC03- Type Pitaji Playz in search");
@@ -764,7 +764,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         
   		
         OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("IGRI - indian");
   		System.out.println("TC03- Type IGRI in search");
@@ -784,7 +784,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
          
    		
         OpenSearch();
-   		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+   		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
    		System.out.println("TC02- Click on search box");
    		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("kaztro");
    		System.out.println("TC03- Type kaztro in search");
@@ -805,7 +805,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
       
 		
         OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("DemondproX Gaming");
 		System.out.println("TC03- Type DemondproX Gaming in search");
@@ -833,7 +833,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
        
  		
  		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("SIGI-South India GTA Invitational");
  		System.out.println("TC03- Type SIGI-South India GTA Invitational in search");
@@ -854,7 +854,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("FEARLESS ESPORTS");
 		System.out.println("TC03- Type FEARLESS ESPORTS in search");
@@ -880,7 +880,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Ultra OP");
 		System.out.println("TC03- Type ULTRA OP in search");
@@ -902,7 +902,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
   		
    		OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("AdEn");
   		System.out.println("TC03- Type AdEn in search");
@@ -923,7 +923,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Gaming PUJA");
 		System.out.println("TC03- Type AdEn in search");
@@ -945,7 +945,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
   		
    		OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("FBD FUN CLUB");
   		System.out.println("TC03- Type FBD FUN CLUB in search");
@@ -968,7 +968,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Republic Army");
 		System.out.println("TC03- Type Republic Army in search");
@@ -989,7 +989,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
   		
    		OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Lucifer SaUrav");
   		System.out.println("TC03- Type Lucifer SaUrav in search");
@@ -1010,7 +1010,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("iYD LAZY");
 		System.out.println("TC03- Type iYD LAZY in search");
@@ -1031,7 +1031,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
   		
    		OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("SuRYanSh ExD");
   		System.out.println("TC03- Type SuRYanSh ExD in search");
@@ -1061,7 +1061,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
    
 		
    		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Thoppi");
 		System.out.println("TC03- Type Thoppi in search");
@@ -1143,7 +1143,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
      
   		
      		OpenSearch();
-  		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+  		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
   		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("APL ESPORTS");
   		System.out.println("TC03- Type APL ESPORTS in search");
@@ -1169,7 +1169,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  		
     	OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Snax Gaming");
  		System.out.println("TC03- Type snax gaming in search");
@@ -1194,7 +1194,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  		
  	    OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Calvin");
  		System.out.println("TC03- Type calvin in search");
@@ -1261,7 +1261,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("EXTROVERT OG");
 		System.out.println("TC03- Type EXTROVERT OG in search");
@@ -1284,7 +1284,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BlackDay Gaming");
 		System.out.println("TC03- Type BlackDaY Gaming in search");
@@ -1308,7 +1308,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("KIARAA GAMING");
 	 	System.out.println("TC03- Type KIARAA GAMING in search");
@@ -1331,7 +1331,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Adii PLaYZ ");
 		System.out.println("TC03- Type Adii PLaYZ  in search");
@@ -1356,7 +1356,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys(" Caramel");
 	 	System.out.println("TC03- Type  Caramel  in search");
@@ -1380,7 +1380,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 		
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("VENOM GAMING");
 		System.out.println("TC03- Type  VENOM GAMING  in search");
@@ -1404,7 +1404,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("15xQueen");
 	 	System.out.println("TC03- Type  creator name  in search");
@@ -1430,7 +1430,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Crocky MD");
 		System.out.println("TC03- Type Crocky MD in search");
@@ -1451,7 +1451,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("shreeman legend");
 		System.out.println("TC03- Type shreeman legend in search");
@@ -1472,7 +1472,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
 		
  		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Queen is");
 		System.out.println("TC03- Type Queen is Live in search");
@@ -1494,7 +1494,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
   
  		
   		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Swasti Gaming");
  		System.out.println("TC03- Type Swasti Gaming in search");
@@ -1515,7 +1515,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 		
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("IYD MAX");
 		System.out.println("TC03- Type iyd MAX PLAYZ in search");
@@ -1536,7 +1536,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  		
  		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("RAO LIVE");
  		System.out.println("TC03- Type RAO FF LIVE in search");
@@ -1560,7 +1560,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
  		
  		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Devil Is");
  		System.out.println("TC03- Type Devil Is On in search");
@@ -1583,7 +1583,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("MALLU");
 		System.out.println("TC03- TypeMALLU VINNER GAMING in search");
@@ -1607,7 +1607,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  	
  		OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("PIPO PAPO");
 	 	System.out.println("TC03- Type PIPO PAPO in search");
@@ -1636,7 +1636,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("JB10");
 		System.out.println("TC03- Type JB10 in search");
@@ -1657,7 +1657,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
  	
  		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GIGIGONEMAD");
  		System.out.println("TC03- Type GIGIGONEMAD in search");
@@ -1682,7 +1682,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("CYNTHIA ");
 		System.out.println("TC03- Type CYNTHIA IS LIVE in search");
@@ -1707,7 +1707,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 
     	OpenSearch();
-      clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+      clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
       System.out.println("TC02- Click on search box");
       (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("8bitbeg4mercy");
       System.out.println("TC03- Type 8bitbeg4mercy in search");
@@ -1729,7 +1729,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("RAKHAL D GAMING");
 		System.out.println("TC03- Type creator name in search");
@@ -2030,7 +2030,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
  	
  	    OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Miss Megs");
  		System.out.println("TC03- Type creator name in search");
@@ -2052,7 +2052,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("OG-MR.JAY");
 		System.out.println("TC03- Type OG-MR.JAY in search");
@@ -2075,7 +2075,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
  	
  		OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("CHERRY IS LIVE");
  		System.out.println("TC03- Type creator name in search");
@@ -2097,7 +2097,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("AAFAT");
 		System.out.println("TC03- Type creator name in search");
@@ -2123,7 +2123,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("NODWIN Gaming");
 		System.out.println("TC03- Type creator name in search");
@@ -2169,7 +2169,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("PARTH GAMING");
 		System.out.println("TC03- Type creator name in search");
@@ -2190,7 +2190,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  	public void MiningGirlRecordedStreamPro81() throws InterruptedException, MalformedURLException {
 
  	    OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Mining Girl");
  		System.out.println("TC03- Type creator name in search");
@@ -2209,7 +2209,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 	public void iYDMitishRecordedStreamPro82() throws InterruptedException, MalformedURLException {
 
 	    OpenSearch();
-		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		System.out.println("TC02- Click on search box");
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("IYD Mitish");
 		System.out.println("TC03- Type creator name in search");
@@ -2230,7 +2230,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Vedi Mulgi");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2251,7 +2251,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("FG ARMY");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2273,7 +2273,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
  	
  	 	OpenSearch();
- 	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  	 	System.out.println("TC02- Click on search box");
  	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("FAM FF");
  	 	System.out.println("TC03- Type  creator name in search");
@@ -2294,7 +2294,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("SARK Gamer");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2327,7 +2327,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
  
 	
 	OpenSearch();
-	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	System.out.println("TC02- Click on search box");
 	Thread.sleep(1000);
 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("XENO");
@@ -2356,7 +2356,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
   
  	
  	OpenSearch();
- 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  	System.out.println("TC02- Click on search box");
  	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Kamil FF 1M");
  	System.out.println("TC03- Type Creator name in search");
@@ -2377,7 +2377,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("FG ARMY");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2397,7 +2397,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 //	 	OpenSearch();
-//	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+//	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 //	 	System.out.println("TC02- Click on search box");
 //	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Parallel India");
 //	 	System.out.println("TC03- Type  creator name in search");
@@ -2418,7 +2418,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("RIC UCHIHA");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2440,7 +2440,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
  	
  	 	OpenSearch();
- 	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  	 	System.out.println("TC02- Click on search box");
  	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("LIYA PLAYZ");
  	 	System.out.println("TC03- Type  creator name in search");
@@ -2460,7 +2460,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("EGL AMAN");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2482,7 +2482,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 	 	OpenSearch();
-	 	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	 	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	 	System.out.println("TC02- Click on search box");
 	 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("1M Events");
 	 	System.out.println("TC03- Type  creator name in search");
@@ -2503,7 +2503,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	System.out.println("TC02- Click on search box");
 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Chinmay Kotkar");
 	System.out.println("TC03- Type SuRYanSh ExD in search");
@@ -2525,7 +2525,7 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
 
 	
 		OpenSearch();
-	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 	System.out.println("TC02- Click on search box");
 	(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("ZiNGO 69");
 	System.out.println("TC03- Type Thoppi in search");
@@ -2544,37 +2544,40 @@ public class RecordedStreamTest<MobileElement> extends Functions  {
         @Test(priority = 97)
         public void Logout97() throws InterruptedException 
 {
-//           OpenSideNav();
-//            clickAndWaitForElementWithId("com.threesixteen.app:id/iv_arrow_username_lrps");
-//            System.out.println("TC02- open profile");
-//            Thread.sleep(3000);
-//     
-//            if (isVisibleWithXPath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView")) {
-//            driver.findElement(By.xpath("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView")).click();
-//            driver.findElement(By.xpath("//*[contains(@text,'Edit Channel')]")).click();
-//            System.out.println("TC04- Click on Edit channel");
-//            Thread.sleep(2000);
-//            }
-//            else
-//            {
-//            	   clickAndWaitForElementWithId(
-//                           "com.threesixteen.app:id/iv_settings");
-//                   System.out.println("TC03- Click on three dots");
-//                   Thread.sleep(2000);
-//                driver.findElement(By.xpath("//*[contains(@text,'Edit Channel')]")).click();
-//                System.out.println("TC04- Click on Edit channel");
-//                Thread.sleep(2000);
-//            }
-//            driver.findElement(AppiumBy.androidUIAutomator(
-//    	            "new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(2)"));
-//            Thread.sleep(2000);
-//            driver.findElement(By.xpath("//*[contains(@text,'Logout')]")).click();
-//            System.out.println("TC05- Click on Logout");
-//            Thread.sleep(2000);
-//            driver.findElement(By.xpath("//*[contains(@text,'Yes')]")).click();
-//            Thread.sleep(2000);
-//   		    clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.LinearLayout[2]/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.ImageView");
-//            System.out.println("TC06- Click on Gmail");
+          OpenSideNav();
+           clickAndWaitForElementWithId("com.threesixteen.app:id/iv_arrow_username_lrps");
+           System.out.println("TC02- open profile");
+           Thread.sleep(3000);
+    
+           if (isVisibleWithXPath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView")) {
+           driver.findElement(By.xpath("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView")).click();
+           driver.findElement(By.xpath("//*[contains(@text,'Edit Channel')]")).click();
+           System.out.println("TC04- Click on Edit channel");
+           Thread.sleep(2000);
+           }
+           else
+           {
+           	   clickAndWaitForElementWithId(
+                          "com.threesixteen.app:id/iv_settings");
+                  System.out.println("TC03- Click on three dots");
+                  Thread.sleep(2000);
+               driver.findElement(By.xpath("//*[contains(@text,'Edit Channel')]")).click();
+               System.out.println("TC04- Click on Edit channel");
+               Thread.sleep(2000);
+           }
+           driver.findElement(AppiumBy.androidUIAutomator(
+   	            "new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(2)"));
+           Thread.sleep(2000);
+           driver.findElement(By.xpath("//*[contains(@text,'Logout')]")).click();
+           System.out.println("TC05- Click on Logout");
+           Thread.sleep(2000);
+           driver.findElement(By.xpath("//*[contains(@text,'Yes')]")).click();
+           Thread.sleep(2000);
+  		    clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.LinearLayout/android.widget.LinearLayout[2]/android.widget.LinearLayout/android.widget.LinearLayout/android.widget.ImageView");
+           System.out.println("TC06- Click on Gmail");
+		              Thread.sleep(2000); 
+					  driver.navigate().back();
+					  Thread.sleep(2000);
 
            
             

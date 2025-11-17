@@ -45,7 +45,7 @@ public class Scroll_Script<MobileElement, Rotatable> extends Functions {
                 "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
         System.out.println("TC01- Open Search");
 		Thread.sleep(2000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
 		Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
@@ -199,7 +199,7 @@ public class Scroll_Script<MobileElement, Rotatable> extends Functions {
                 "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
         System.out.println("TC01- Open Search");
 		Thread.sleep(2000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
 		Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
@@ -276,7 +276,7 @@ public class Scroll_Script<MobileElement, Rotatable> extends Functions {
                 "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
         System.out.println("TC01- Open Search");
 		Thread.sleep(2000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
 		Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bgmi");

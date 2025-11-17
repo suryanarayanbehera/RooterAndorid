@@ -10,6 +10,7 @@
     <classes>
        <class name="Trial.LiveStream_script"/>
             <class name="Trial.Reel_Script"/>
+            
     </classes>
   </test> <!-- Default Test(failed)(failed)(failed)(failed)(failed)(failed)(failed)(failed) -->
 </suite> <!-- Failed suite [Failed suite [Failed suite [Failed suite [Failed suite [Failed suite [Failed suite [Failed suite [Default Suite]]]]]]]] -->

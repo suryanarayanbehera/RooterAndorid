@@ -4,7 +4,6 @@ import java.time.Duration;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.NoSuchElementException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
@@ -23,7 +22,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	public void SideNavigationDiamond1() throws InterruptedException {
 
 		clickAndWaitForElementWithId("com.threesixteen.app:id/iv_profile_image");
-		System.out.println("TC01- opens side nav");
+		System.out.println("TC011111- opens side nav");
 		clickAndWaitForElementWithId("com.threesixteen.app:id/txt_diamonds");
 		System.out.println("TC02- open Diamond history from side nav");
 		Thread.sleep(3000);
@@ -88,7 +87,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
       String targetText = "Buy Diamonds";
         boolean textFound = false;
         int maxScrolls = 5;
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(2));
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
         for (int i = 0; i < maxScrolls && !textFound; i++) {
             try {
@@ -104,7 +103,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
         }
         driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
         System.out.println("Clicking on: " + targetText);
-        String targetText1 = "₹ 10";
+        String targetText1 = "100";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
 
@@ -217,7 +216,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 		driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
 		System.out.println("Clicking on: " + targetText);
 		Thread.sleep(1000);  
-		String targetText1 = "₹ 50";
+		String targetText1 = "520";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
 
@@ -331,7 +330,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	        }
 	        driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
 	        System.out.println("Clicking on: " + targetText);
-	       String targetText1 = "₹ 250";
+	       String targetText1 = "2600";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
 
@@ -388,15 +387,15 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	        }
 	        driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
 	        System.out.println("Clicking on: " + targetText);
-      String targetText1 = "₹ 500";
+      String targetText1 = "5100";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
 
 	        for (int i = 0; i < maxScrolls1 && !textFound1; i++) {
 	            try {
 	                driver.findElement(
-	               		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText + "\"))"));         
-	                textFound = true;
+	               		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText1 + "\"))"));         
+	                textFound1 = true;
 	                System.out.println("TC02- Product description scrolled and found");
 	            } catch (Exception e) {
 	                driver.findElement(
@@ -429,7 +428,7 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 		 String targetText = "Buy Diamonds";
 	        boolean textFound = false;
 	        int maxScrolls = 5; 
-	        WebDriverWait loopWait9 = new WebDriverWait(driver, Duration.ofSeconds(1));
+	        WebDriverWait loopWait9 = new WebDriverWait(driver, Duration.ofSeconds(5));
 
 	        for (int i = 0; i < maxScrolls && !textFound; i++) {
 	            try {
@@ -445,36 +444,44 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	        }
 	        driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
 	        System.out.println("Clicking on: " + targetText);
+		Thread.sleep(1000);
 
-	    	String targetText1 = "₹ 600";
+	    	 String targetText1 = "6100";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
+	        WebDriverWait loopWait10 = new WebDriverWait(driver, Duration.ofSeconds(1));
 
 	        for (int i = 0; i < maxScrolls1 && !textFound1; i++) {
 	            try {
 	                driver.findElement(
-	               		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText + "\"))"));         
-	                textFound = true;
+	               		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText1 + "\"))"));         
+	                textFound1 = true;
 	                System.out.println("TC02- Product description scrolled and found");
 	            } catch (Exception e) {
-	                driver.findElement(
+
+					 driver.findElement(
 	                    AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollForward()"));
-	            }
+	                loopWait10.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//*[contains(@text,'" + targetText1 + "')]"))); 
+				}
 	        }
+				        Thread.sleep(1000);  
+		driver.findElement(AppiumBy.androidUIAutomator(
+					"new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(2)"));
+
+						
 	        driver.findElement(By.xpath("//*[contains(@text,'" + targetText1 + "')]")).click();
 	        System.out.println("Clicking on: " + targetText1);
-	        Thread.sleep(1000);  
-			clickAndWaitForElementWithId("com.threesixteen.app:id/btn_buy");
-			System.out.println("TC42 -Click on Buy now");
-			clickAndWaitForElementWithId("com.threesixteen.app:id/tv_proceed_dcd");
-			System.out.println("TC43 -Click on continue");
-			clickAndWaitForElementWithXpath1(
-					"/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[1]/android.widget.TextView[1]");
-			System.out.println("TC44 -Click on paytm");
-			Thread.sleep(1000);
-			driver.navigate().back();
-			Thread.sleep(1000);
-			
+	        Thread.sleep(2000);  
+		clickAndWaitForElementWithId("com.threesixteen.app:id/btn_buy");
+		System.out.println("TC36 -Click on Buy now");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/tv_proceed_dcd");
+		System.out.println("TC37 -Click on continue");
+		clickAndWaitForElementWithXpath1(
+				"/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[1]/android.widget.TextView[1]");
+		System.out.println("TC38 -Click on paytm");
+		Thread.sleep(1000);
+		driver.navigate().back();
+		Thread.sleep(1000);
 		}
 	    
 
@@ -660,6 +667,10 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	            clickAndWaitForElementWithId("com.threesixteen.app:id/iv_close");
 
             }    
+			else
+			{
+				System.out.println("No repeating text found more than twice.");
+			}
         }
      }
 	

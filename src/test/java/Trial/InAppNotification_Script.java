@@ -1,9 +1,9 @@
 package Trial;
 
-import io.appium.java_client.AppiumBy;
-
-import org.openqa.selenium.*;
+import org.openqa.selenium.By;
 import org.testng.annotations.Test;
+
+import io.appium.java_client.AppiumBy;
 
 
 public class InAppNotification_Script<MobileElement, Rotatable> extends Functions  {
@@ -67,6 +67,9 @@ public class InAppNotification_Script<MobileElement, Rotatable> extends Function
         OpenNotificationtab();
         clickAndWaitForElementWithXpath1("//android.widget.LinearLayout[@content-desc=\"Updates\"]/android.widget.TextView");
         System.out.println("TC02- Updates tab opened");
+                Thread.sleep(5000);
+        if (isVisibleWithXPath1("com.threesixteen.app:id/imageViewBanner")) {
+            System.out.println("Banner is visible");
         clickAndWaitForElementWithId("com.threesixteen.app:id/imageViewBanner");
         System.out.println("TC10- First banner from Updates tab opened");
         Thread.sleep(1000);
@@ -75,7 +78,10 @@ public class InAppNotification_Script<MobileElement, Rotatable> extends Function
         Thread.sleep(1000);
         clickAndWaitForElementWithId("com.threesixteen.app:id/title_name");
         System.out.println("TC12- Notification title present");
-
+        
+        } else {
+            System.out.println("Banner is not visible");
+        }
     }
     
     

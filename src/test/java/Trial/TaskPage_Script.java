@@ -69,10 +69,9 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
             
             driver.findElement(By.xpath("//*[contains(@text,'How To Win?')]")).click();
             System.out.println("TC12- click on how to win again");
-            Thread.sleep(000);
+            Thread.sleep(1000);
             
-            driver.findElement(By.xpath("/hierarchy/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/android.view.View/android.view.View/android.view.View/android.view.View[2]/android.widget.ImageView\n" + //
-								"")).click();
+            driver.findElement(By.xpath("/hierarchy/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/android.view.View/android.view.View/android.view.View/android.view.View[2]/android.view.View/android.view.View[1]/android.widget.ImageView")).click();
             System.out.println("TC13- click on cross icon");
           
             
@@ -125,9 +124,9 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
    
             
 	    	OpenTaskPage();
-	        Thread.sleep(1000);
-	        if (isVisibleWithId("com.threesixteen.app:id/tv_daily_streak")) {
-            driver.findElement(By.id("com.threesixteen.app:id/tv_daily_streak")).click();
+	        Thread.sleep(2000);
+	        if (isVisibleWithId("com.threesixteen.app:id/tvDailyStreak")) {
+            driver.findElement(By.id("com.threesixteen.app:id/tvDailyStreak")).click();
             System.out.println("TC02- click daily streak on new format page");
             Thread.sleep(1000);
             if (isVisibleWithId("com.threesixteen.app:id/btn_collect")) {
@@ -148,6 +147,10 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
             System.out.println("TC08- click on how to win");
             }
 	        }
+			else
+			{
+				System.out.println("TC03x- Collect button not visible. clicked on close");
+			}
 	        }
     else
     {           
@@ -663,7 +666,6 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
 				        SkipSurvey();
 				        SkipAd();
                         SkipAd();
-//				        clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[2]/android.widget.GridView/android.widget.FrameLayout[1]");
 				        clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/android.widget.FrameLayout[1]/androidx.compose.ui.platform.ComposeView/android.view.View/android.view.View/android.view.View[2]/android.view.View[3]/android.view.View");
 				        System.out.println("TC02- Gaming section  open in Rewards");
 				        Thread.sleep(2000);
@@ -675,9 +677,10 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
 //				        Thread.sleep(1000);
 //				        driver.navigate().back();
 //				        Thread.sleep(1000);
-//				        clickAndWaitForElementWithId("com.threesixteen.app:id/tv_buy_diamonds");
-//				        System.out.println("TC05- click on collect pending coins");
-//				        Thread.sleep(1000);
+                        
+				        // clickAndWaitForElementWithId("com.threesixteen.app:id/tv_buy_diamonds");
+				        // System.out.println("TC05- click on collect pending coins");
+				        // Thread.sleep(1000);
 
 				     
 				 }
@@ -839,7 +842,7 @@ public class TaskPage_Script<MobileElement, Rotatable> extends Functions {
 //				            System.out.println("TC06- bottomsheet closed");
 //				            Thread.sleep(1000);
 				            clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.widget.FrameLayout/androidx.compose.ui.platform.ComposeView/android.view.View/android.view.View[1]/android.view.View[3]/android.widget.TextView[1]");
-				            System.out.println("TC07- Names are co ming in leaderboard");
+				            System.out.println("TC07- Names are coming in leaderboard");
 				            Thread.sleep(1000);     
 				            clickAndWaitForElementWithXpath1("//*[contains(@text,'Individual Performance')]");
 				            System.out.println("TC08- Individual performance sheet opned");

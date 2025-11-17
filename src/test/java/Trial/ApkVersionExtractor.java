@@ -11,7 +11,7 @@ public class ApkVersionExtractor {
     public static String getAppVersion(String apkPath) {
         // First try aapt if available
         String version = tryAaptExtraction(apkPath);
-        if (!"8.4.10".equals(version)) {
+        if (!"8.4.12 ".equals(version)) {
             return version;
         }
         
@@ -23,7 +23,7 @@ public class ApkVersionExtractor {
         try {
             // Validate apkPath to prevent command injection
             if (apkPath == null || !apkPath.endsWith(".apk") || !new File(apkPath).exists()) {
-                return "8.4.10";
+                return "8.4.12 ";
             }
             
             ProcessBuilder pb = new ProcessBuilder("aapt", "dump", "badging", apkPath);
@@ -49,12 +49,11 @@ public class ApkVersionExtractor {
             // aapt not available or failed, will use fallback
         }
         
-        return "8.4.10";
+        return "8.4.12";
     }
     
     private static String getVersionFromFile(String apkPath) {
-        // Return the current app version
-        return "8.4.10";
+        return "8.4.12 ";
     }
     
     private static String extractValue(String line, String key) {

@@ -18,8 +18,8 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
 
 
-    @Test(priority = 1)
-    public void BasicSearchTest1() throws InterruptedException {
+    // @Test(priority = 1)
+    // public void BasicSearchTest1() throws InterruptedException {
 
 //    	OpenSearch();
 //        clickAndWaitForElementWithId("com.threesixteen.app:id/tv_view_all");
@@ -43,7 +43,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 //        clickAndWaitForElementWithId("com.threesixteen.app:id/iv_back");
 //        System.out.println("TC12- Back from Profile");
         
-    }
+    // }
 
    
 
@@ -53,7 +53,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
 		Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Garena Free Fire");
         System.out.println("TC02- Type Garena Free Fire in search");
@@ -77,7 +77,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
 		Thread.sleep(2000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
 		Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Garena Free Fire");
@@ -107,7 +107,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
     public void IRLSearchReelTest4() throws InterruptedException, MalformedURLException {
 
     	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("irl");
         System.out.println("TC02- Type IRL in search");
@@ -130,7 +130,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
 		Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("irl");
         System.out.println("TC03- Type irl in search");
@@ -152,7 +152,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
     public void MinecraftSearchVideoTest6() throws InterruptedException, MalformedURLException {
        
     	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("minecraft");
         System.out.println("TC03- Type Minercraft in search");
@@ -193,7 +193,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
         Thread.sleep(2000); 
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(2000); 
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");
@@ -216,7 +216,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
     {
     	driver.navigate().back();
         Thread.sleep(2000); 
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(2000); 
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");
@@ -277,7 +277,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");
         System.out.println("TC02- Type BGMS in search");
@@ -304,7 +304,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
         System.out.println("TC03- Type BGMI in search");
@@ -350,7 +350,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
     public void MinecraftSearchReelTest10() throws InterruptedException, MalformedURLException {
 
     	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
         System.out.println("TC02- Type Minecraft in search");
@@ -376,7 +376,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 
     	OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bgmi");
@@ -417,7 +417,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
     public void BGMISearchReelTest12() throws InterruptedException, MalformedURLException {
 
      	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
         System.out.println("TC02- Type BGMI in search");
@@ -439,7 +439,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void PUBGSearchReelTest13() throws InterruptedException, MalformedURLException {
 
  	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("PUBG Mobile");
      System.out.println("TC02- Type PUBG MObile in search");
@@ -463,7 +463,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void MinecraftSearchVideoTest14() throws InterruptedException, MalformedURLException {
     
  	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
      System.out.println("TC03- Type Minecraft in search");
@@ -503,7 +503,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void GTASearchVideoTest15() throws InterruptedException, MalformedURLException {
     
  	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      Thread.sleep(1000);   
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GTA");
@@ -533,7 +533,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void GTASearchReelTest16() throws InterruptedException, MalformedURLException {
 
  	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GTA");
      System.out.println("TC02- Type GTA in search");
@@ -560,7 +560,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void GTASearchCreatorList17() throws InterruptedException, MalformedURLException {
 
  	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GTA");
      System.out.println("TC02- Type GTA in search");
@@ -584,7 +584,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
  public void MinecreftSearchCreatorList18() throws InterruptedException, MalformedURLException {
 
     	OpenSearch();
-     clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+     clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
      System.out.println("TC02- Click on search box");
      (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
      System.out.println("TC02- Type Minecraft in search");
@@ -610,7 +610,7 @@ public class Search_Script<MobileElement, Rotatable> extends Functions {
 public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLException {
 
 	OpenSearch();
-    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
     System.out.println("TC02- Click on search box");
     (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("PUBG");
     System.out.println("TC02- Type PUBG in search");
@@ -637,7 +637,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 			   
 				OpenSearch();
 			    Thread.sleep(1000);
-			    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+			    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 			    System.out.println("TC02- Click on search box");
 			    Thread.sleep(2000);   
 			    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
@@ -729,7 +729,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 			   
 				OpenSearch();
 			    Thread.sleep(1000);
-			    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+			    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 			    System.out.println("TC02- Click on search box");
 			    Thread.sleep(1000);
 			    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
@@ -805,7 +805,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 		public void BGMISearchCreatortabTest22() throws InterruptedException, MalformedURLException {
 		
 			OpenSearch();
-		    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		    System.out.println("TC02- Click on search box");
 		    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
 		    System.out.println("TC03- Type bgmi in search");
@@ -830,7 +830,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 		
 			OpenSearch();
 			Thread.sleep(1000);
-		    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		    System.out.println("TC02- Click on search box");
 		    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("PUBG");
 		    System.out.println("TC03- Type PUBG in search");
@@ -858,7 +858,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 		
 			OpenSearch();
 			Thread.sleep(1000);
-		    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		    System.out.println("TC02- Click on search box");
 		    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("GTA");
 		    System.out.println("TC03- Type GTA in search");
@@ -882,7 +882,7 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 		public void MinecraftSearchCreatortabTest25() throws InterruptedException, MalformedURLException {
 		
 			OpenSearch();
-		    clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		    clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 		    System.out.println("TC02- Click on search box");
 		    (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
 		    System.out.println("TC03- Type Minecraft in search");
@@ -908,11 +908,11 @@ public void PUBGSearchCreatorList19() throws InterruptedException, MalformedURLE
 				
 			   OpenSearch();
 			       Thread.sleep(1000);
-				clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+				clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 				System.out.println("TC02- Click on search box");
 			       Thread.sleep(1000);
 				(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Quantum");
-				System.out.println("TC03- Type Quasntum in search");
+				System.out.println("TC03- Type Quantum in search");
 			       Thread.sleep(1000);
 				driver.executeScript("mobile: performEditorAction", ImmutableMap.of("action", "search"));
 		  		System.out.println("TC04- Click on ENTER");

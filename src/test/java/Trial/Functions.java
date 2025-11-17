@@ -1018,46 +1018,44 @@ private static void clickAndWaitForElementWithtext(String string) {
  
  
 public static void TabSwitch() throws InterruptedException {
-                            Thread.sleep(2000);
+                            Thread.sleep(1000);
 
     for (int i = 1; i <= 5; i++) {
                     SkipCollectCoinBottomSheet();
 
-       
-            if (isVisibleWithXPath1("//android.view.View[@content-desc=\"Reels\"]")) {
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Reels\"]");
                 System.out.println("reel tab clicked");
-            }
-                        Thread.sleep(2000);
+            
+                        Thread.sleep(1000);
 
             SkipCollectCoinBottomSheet();
-            if (isVisibleWithXPath1("//android.view.View[@content-desc=\"Rewards\"]")) {
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Rewards\"]");
                 System.out.println("reward tab clicked");
-            }
-                        Thread.sleep(2000);
+            
+                        Thread.sleep(1000);
 
             SkipCollectCoinBottomSheet();
             
-            if (isVisibleWithXPath1("//android.view.View[@content-desc=\"Home\"]")) {
+            
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Home\"]");
                 System.out.println("home tab clicked");
-            }
+            
 
-                        Thread.sleep(2000);
+                        Thread.sleep(1000);
                         SkipCollectCoinBottomSheet();
 
-            if (isVisibleWithXPath1("//android.view.View[@content-desc=\"Explore\"]")) {
+           
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Explore\"]");
                 System.out.println("explore tab clicked");
-            }
+            
 
-                        Thread.sleep(2000);
+                        Thread.sleep(1000);
                                 SkipCollectCoinBottomSheet();
-     System.out.println("F--> Simplified Tabs Switch Done");
+     System.out.println("F-->  Tabs Switch Done");
 
         }
-    
+         System.out.println("F--> final  Tabs Switch Done");
+
 } 
 
 
@@ -1068,7 +1066,6 @@ public static void TabSwitch() throws InterruptedException {
 public static void SkipCollectCoinBottomSheet() throws InterruptedException {
 	
 	
-    Thread.sleep(2000);
 
 
 	if (isVisibleWithXPath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.ImageView[1]"))
@@ -1077,7 +1074,6 @@ public static void SkipCollectCoinBottomSheet() throws InterruptedException {
        clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.view.ViewGroup/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.ImageView[1]");
        System.out.println("TF00- Removed collect pending coin bottom sheet");
     } 
-    Thread.sleep(1000);
 
 	
 	 if (isVisibleWithXPath1("//*[contains(@text,'Continue Watching')]")) {
@@ -1388,10 +1384,16 @@ public static void ReelTest() throws InterruptedException {
     clickAndWaitForElementWithId("com.threesixteen.app:id/tv_post_date");
     System.out.println("TC08- Reel views present");
     Thread.sleep(2000);
+    if (isVisibleWithId("com.threesixteen.app:id/iv_more")) {
+            clickAndWaitForElementWithId("com.threesixteen.app:id/iv_more");
+    }
+    else
+    {
     driver.navigate().back();
     Thread.sleep(2000);
     clickAndWaitForElementWithId("com.threesixteen.app:id/iv_more");
     System.out.println("TC09- Clicked on Three dots");
+    }
     Thread.sleep(2000);
     if (isVisibleWithXPath1("//*[contains(@text,'Report')]")) {
     driver.findElement(By.xpath("//*[contains(@text,'Report')]")).click();
@@ -1609,7 +1611,7 @@ else
       }
       else
       {
-    	  clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+    	  clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC46- 2x not coming in Active tasks bottom sheet");
         Thread.sleep(2000);
       }
@@ -1735,7 +1737,7 @@ public void CheckVideoProgress() throws InterruptedException {
     JavascriptExecutor js = (JavascriptExecutor) driver;
 
     String[] adXpaths = {
-        "//android.widget.ImageButton[@content-desc=\"Close\"]",
+         "//android.widget.ImageButton[@content-desc=\"Close\"]",
         "//android.widget.ImageButton[@content-desc='Close']",
         "//*[contains(@text,'Close')]",
         "//*[contains(@text,'Skip video')]",
@@ -1745,10 +1747,17 @@ public void CheckVideoProgress() throws InterruptedException {
         "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View/android.view.View/android.view.View/android.view.View/android.view.View[5]/android.view.View/android.widget.Button",
         "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View/android.view.View/android.view.View/android.view.View/android.view.View[2]/android.view.View/android.widget.Button",
         "//android.widget.FrameLayout[@content-desc=\"IAInterstitialView\"]/android.widget.FrameLayout[2]/android.widget.FrameLayout[2]/android.widget.ImageView",
-        "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View[2]/android.view.View[2]/android.widget.Button"
+        "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View[2]/android.view.View[2]/android.widget.Button",
+        "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View/android.view.View[1]/android.view.View/android.view.View[2]/android.view.View",
+        "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.RelativeLayout/android.widget.FrameLayout/android.webkit.WebView/android.webkit.WebView/android.view.View/android.view.View/android.view.View[1]/android.view.View/android.view.View[2]/android.widget.TextView"
+
+
+
+
+
     };
 
-    for (int i = 0; i < 6; i++) {
+    for (int i = 0; i < 5; i++) {
         for (String xpath : adXpaths) {
             if (isVisibleWithXPath1(xpath)) {
                 try {
@@ -1881,7 +1890,7 @@ clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.
 
 
 public static void CheckReelProgress() throws InterruptedException {
-    Thread.sleep(5000);
+    Thread.sleep(10000);
 
     WebElement seekbarposition = driver.findElement(By.id("com.threesixteen.app:id/linearProgressIndicator"));
     String progressValue = seekbarposition.getText();
@@ -1980,14 +1989,16 @@ if (isVisibleWithId("com.threesixteen.app:id/et_mobile")) {
     // Wait before proceeding
     Thread.sleep(2000);
     clickAndWaitForElementWithId("com.threesixteen.app:id/btn_send");
-    System.out.println("Clicked on continue button");
+    System.out.println("Clicked on continue button after entering phone number");
 
-    Thread.sleep(2000);
+    Thread.sleep(5000);
 
-  (driver).findElement(By.id("com.threesixteen.app:id/et_ot")).sendKeys("454545");
+  (driver).findElement(By.id("com.threesixteen.app:id/et_otp")).sendKeys("454545");
 
     System.out.println("Entered OTP");
         Thread.sleep(5000);
+            System.out.println("LOGIN SUCCESSFUL");
+
 
 }
 

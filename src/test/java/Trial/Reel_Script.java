@@ -34,7 +34,7 @@ public class Reel_Script<MobileElement, Rotatable> extends Functions {
         
         OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
   		System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bgmi");
@@ -343,7 +343,7 @@ public class Reel_Script<MobileElement, Rotatable> extends Functions {
 
         OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Zainab");
@@ -565,7 +565,7 @@ public class Reel_Script<MobileElement, Rotatable> extends Functions {
 
         OpenSearch();
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("zainab");
@@ -603,7 +603,7 @@ public class Reel_Script<MobileElement, Rotatable> extends Functions {
 
         OpenSearch();
         Thread.sleep(2000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");
@@ -1094,7 +1094,7 @@ public void ReelsftercomingfromBackground19() throws InterruptedException, Malfo
 
 	   OpenSearch();
        Thread.sleep(2000);
-       clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+       clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
        System.out.println("TC02- Click on search box");
        Thread.sleep(2000);
        (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");

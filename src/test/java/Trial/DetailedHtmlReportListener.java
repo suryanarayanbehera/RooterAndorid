@@ -74,6 +74,10 @@ public class DetailedHtmlReportListener implements ITestListener {
             writer.println("<strong>🧪 Tester:</strong> Harshit Mishra</p>");
             writer.println("</div>");
 
+
+
+
+            
             // Table header
             writer.println("<table>");
             writer.println("<tr>");

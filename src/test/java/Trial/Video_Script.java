@@ -319,7 +319,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
             }
             else
             {
-            	clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+            	clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
            		System.out.println("TC11- 2x not coming in Active tasks bottom sheet");
                  Thread.sleep(1000);
             }
@@ -351,7 +351,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
     public void SearcchVideoplayerComment10() throws InterruptedException {
 
         OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(2000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bgmi");
@@ -393,7 +393,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
     public void searchvideoplayerLikeWatchNWin11() throws InterruptedException {
 
         OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("bgmi");
@@ -427,7 +427,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
         }
         else
         {
-        	 clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        	 clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
        		System.out.println("TC02- 2x not coming in Active tasks bottom sheet");
              Thread.sleep(1000);
         }
@@ -443,7 +443,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
 
         OpenSearch();
 
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
             Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("irl");
@@ -471,7 +471,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
         OpenSearch();
 
         Thread.sleep(3000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("minecraft");
@@ -756,7 +756,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
         OpenSearch();
 
         Thread.sleep(5000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(5000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Minecraft");
@@ -851,17 +851,17 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
         if (isVisibleWithId("com.threesixteen.app:id/miniPlayerPlayPause")) {
         clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");
         clickAndWaitForElementWithId("com.threesixteen.app:id/player_touch_anchor");
-        System.out.println("TC03- Mini player paused & send to portrait");
+        System.out.println("TC06- Mini player paused & send to portrait");
         Thread.sleep(5000);
         }
         clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
         clickAndWaitForElementWithId("com.threesixteen.app:id/iv_fs");
-        System.out.println("TC06- Video player screen Rotate to portrait");
+        System.out.println("TC07- Video player screen Rotate to portrait");
         Thread.sleep(10000);
         clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
         if (isVisibleWithId("com.threesixteen.app:id/iv_volume")) {
             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
-            System.out.println("TC07- mute/UnMute the video");
+            System.out.println("TC08- mute/UnMute the video");
             Thread.sleep(5000);
         } 
         else 
@@ -870,19 +870,35 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");
             clickAndWaitForElementWithId("com.threesixteen.app:id/player_touch_anchor");
-            System.out.println("TC08- Mini player paused & send to portrait");
+            System.out.println("TC09- Mini player paused & send to portrait");
+            Thread.sleep(5000);
+            clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
+             if (isVisibleWithId("com.threesixteen.app:id/iv_volume")) {
+            clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
+            System.out.println("TC10- Mute/unmute the video");
+            Thread.sleep(5000);
+        } 
+        else
+        {
+            Thread.sleep(5000);
+            driver.navigate().back();
+            Thread.sleep(5000);
+            clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");
+            clickAndWaitForElementWithId("com.threesixteen.app:id/player_touch_anchor");
+            System.out.println("TC11- Mini player paused & send to portrait");
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
-            System.out.println("TC09- mute/UnMute the video");
+            System.out.println("TC12- mute/UnMute the video");
             Thread.sleep(5000);
+        }
 
         }
          Thread.sleep(5000);
          clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
          if (isVisibleWithId("com.threesixteen.app:id/iv_volume")) {
             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
-            System.out.println("TC10- Mute/unmute the video");
+            System.out.println("TC13- Mute/unmute the video");
             Thread.sleep(5000);
         } 
         else 
@@ -892,12 +908,12 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");
             clickAndWaitForElementWithId("com.threesixteen.app:id/player_touch_anchor");
-            System.out.println("TC12- Mini player paused & send to portrait");
+            System.out.println("TC14- Mini player paused & send to portrait");
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
             if (isVisibleWithId("com.threesixteen.app:id/iv_volume")) {
             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
-            System.out.println("TC11- mute/UnMute the video");
+            System.out.println("TC15- mute/UnMute the video");
             Thread.sleep(5000);
             }
             else
@@ -908,11 +924,11 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");
             clickAndWaitForElementWithId("com.threesixteen.app:id/player_touch_anchor");
-            System.out.println("TC12- Mini player paused & send to portrait");
+            System.out.println("TC16- Mini player paused & send to portrait");
             Thread.sleep(5000);
             clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_volume");
-            System.out.println("TC13- mute/UnMute the video");
+            System.out.println("TC17- mute/UnMute the video");
             Thread.sleep(5000);
         }
             }
@@ -929,7 +945,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
         OpenSearch();
 
         Thread.sleep(1000);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
         Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");
@@ -1004,7 +1020,7 @@ public class Video_Script<MobileElement, Rotatable> extends Functions  {
 //                "/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[1]/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[3]/android.widget.ImageView");
 //        System.out.println("TC01- Open Search");
 //        Thread.sleep(1000);
-//        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+//        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
 //        System.out.println("TC02- Click on search box");
 //        Thread.sleep(1000);
 //        (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");

@@ -3,7 +3,6 @@ package Trial;
 import java.net.MalformedURLException;
 
 import org.openqa.selenium.By;
-
 import org.testng.annotations.Test;
 
 import com.google.common.collect.ImmutableMap;
@@ -25,7 +24,9 @@ public class LiveStream_script extends Functions {
     @Test(priority = 1, alwaysRun = true)
      public void LiveMiniplayertabswittch1() throws InterruptedException {
           OpenLivetStream();
-         Thread.sleep(5000);
+         Thread.sleep(1000);
+        driver.navigate().back();
+         Thread.sleep(1000);
         driver.navigate().back();
         System.out.println("TC09- Player switch to mini player");
         Thread.sleep(1000);
@@ -454,7 +455,7 @@ public class LiveStream_script extends Functions {
     public void LivebuttonotimeronstreamINSEARCH11() throws InterruptedException, MalformedURLException {
 
         OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
    		Thread.sleep(2000);       
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMS");
@@ -950,8 +951,9 @@ public class LiveStream_script extends Functions {
 
 
     	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
+        Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("LIDOMA ASIA");
         System.out.println("TC03- Type lidoma in search");
         driver.executeScript("mobile: performEditorAction", ImmutableMap.of("action", "search"));
@@ -1103,42 +1105,21 @@ public class LiveStream_script extends Functions {
  
     	
     	Thread.sleep(1000);
-    	if (isVisibleWithXPath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[2]/android.widget.GridView/android.view.ViewGroup[1]/android.widget.Button"))
-    	{ clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[2]/android.widget.GridView/android.view.ViewGroup[1]/android.widget.Button");
-	        System.out.println("TC01- Pro stream tab opened");
-	        if(isVisibleWithId("com.threesixteen.app:id/stream_tier_tag")) {		 
-	 			clickAndWaitForElementWithId("com.threesixteen.app:id/stream_tier_tag");
-	 	        System.out.println("TC03- opened feed");
-	 	        Thread.sleep(7000);
-		  }
-  	      else
-  	      {
+    	
     			OpenLivetStream();
  
-  	      }
-    	}
-    	else
-    	{
-    		if(isVisibleWithXPath1("//*[contains(@text,'Pro Streams')]")) {
-                clickAndWaitForElementWithXpath1("//*[contains(@text,'Pro Streams')]");
-    	        System.out.println("TC01- Pro stream tab opened");
-        		}
-        		else
-        		{
-        			OpenLivetStream();
-        		}
-    	}
-	    if(isVisibleWithId("com.threesixteen.app:id/layout_comment")) {
-        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_comment");
-        System.out.println("TC02- opened stream");
-        SkipSurvey();
-        }
-         else
-        {
-    	 clickAndWaitForElementWithId("com.threesixteen.app:id/click_view");
-         System.out.println("TC02- opened stream");
-         SkipSurvey();
-         }
+    	
+	    // if(isVisibleWithId("com.threesixteen.app:id/layout_comment")) {
+        // clickAndWaitForElementWithId("com.threesixteen.app:id/layout_comment");
+        // System.out.println("TC02- opened stream");
+        // SkipSurvey();
+        // }
+        //  else
+        // {
+    	//  clickAndWaitForElementWithId("com.threesixteen.app:id/click_view");
+        //  System.out.println("TC02- opened stream");
+        //  SkipSurvey();
+        //  }
         Thread.sleep(7000);
         driver.navigate().back();
         Thread.sleep(1000);
@@ -1180,33 +1161,9 @@ public class LiveStream_script extends Functions {
         
     	   Thread.sleep(3000);
     	   
-      	if (isVisibleWithXPath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[2]/android.widget.GridView/android.view.ViewGroup[1]/android.widget.Button"))
-      	{ clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.view.ViewGroup/androidx.viewpager.widget.ViewPager/androidx.recyclerview.widget.RecyclerView/android.widget.FrameLayout/android.view.ViewGroup/android.widget.ScrollView/android.widget.LinearLayout[1]/android.widget.FrameLayout/android.widget.LinearLayout/android.view.ViewGroup[2]/android.widget.GridView/android.view.ViewGroup[1]/android.widget.Button");
-  	        System.out.println("TC01- Pro stream tab opened");
-  	      if(isVisibleWithId("com.threesixteen.app:id/stream_tier_tag")) {		 
-	 			clickAndWaitForElementWithId("com.threesixteen.app:id/stream_tier_tag");
-	 	        System.out.println("TC03- opened feed");
-	 	        Thread.sleep(7000);
-		  }
-  	      else
-  	      {
+      	
     			OpenLivetStream();
  
-  	      }
-      	}
-      	else
-      	{
-      		if(isVisibleWithXPath1("//*[contains(@text,'Pro Streams')]")) {
-              clickAndWaitForElementWithXpath1("//*[contains(@text,'Pro Streams')]");
-  	        System.out.println("TC01- Pro stream tab opened");
-      		}
-      		else
-      		{
-      			OpenLivetStream();
-      		}
-      		
-
-      	}
      	
 		 if (isVisibleWithId("com.threesixteen.app:id/stream_tier_tag")) {		 
 			clickAndWaitForElementWithId("com.threesixteen.app:id/stream_tier_tag");
@@ -1577,7 +1534,7 @@ else
 
 
   	OpenSearch();
-      clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+      clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
       System.out.println("TC02- Click on search box");
       (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("jonathan");
       System.out.println("TC03- Type jonathan in search");
@@ -1599,7 +1556,7 @@ else
 
 		
   	OpenSearch();
-      clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+      clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
       System.out.println("TC02- Click on search box");
  		Thread.sleep(1000);
 		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Zainab");
@@ -1671,7 +1628,7 @@ else
     
  		
   	OpenSearch();
- 		clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+ 		clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
  		System.out.println("TC02- Click on search box");
  		(driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("Mr WolF");
  		System.out.println("TC03- Type Mr wolf in search");
@@ -1753,21 +1710,33 @@ else
 		    	        }
 		    	         else
 		    	        {
+                            if (isVisibleWithId("com.threesixteen.app:id/click_view")) 
+                            {
 		    	    	 clickAndWaitForElementWithId("com.threesixteen.app:id/click_view");
 		    	         System.out.println("TC02- opened stream");
-		    	         }
-				Thread.sleep(7000);
-				if (isVisibleWithId("com.threesixteen.app:id/tv_timer_fls")) 
+		    	        				Thread.sleep(7000);
+                         if (isVisibleWithId("com.threesixteen.app:id/tv_timer_fls")) 
 				{
 				clickAndWaitForElementWithId("com.threesixteen.app:id/tv_timer_fls");
 				System.out.println("TC03- Free review timer is working");
 				clickAndWaitForElementWithId("com.threesixteen.app:id/web_view");
 				}
+            
 				else
 				{
 					System.out.println("TC04- Pro user not seeing free preview");
 
 				}
+            }
+                         else
+                         {
+            		    	         System.out.println("TC02- pro stream not available right now");
+                                     throw  new RuntimeException();
+
+                         }
+                        }
+				Thread.sleep(7000);
+				
 				}
   
   

@@ -39,11 +39,11 @@ public class CommentCount_Script<MobileElement, Rotatable> extends Functions {
             }
             else
             {
-                Thread.sleep(1000);
+                Thread.sleep(2000);
                 clickAndWaitForElementWithId("com.threesixteen.app:id/tv_comment");
                 (driver).findElement(By.id("com.threesixteen.app:id/et_comment")).sendKeys("wow");
                 System.out.println("TC07- Typed wow comment section");
-                Thread.sleep(1000);
+                Thread.sleep(2000);
                 clickAndWaitForElementWithId("com.threesixteen.app:id/iv_post");
                 System.out.println("TC08- Comment on Reel Done");
                 Thread.sleep(1000);
@@ -143,7 +143,7 @@ public class CommentCount_Script<MobileElement, Rotatable> extends Functions {
        	
        
     	OpenSearch();
-        clickAndWaitForElementWithId("com.threesixteen.app:id/title_image");
+        clickAndWaitForElementWithId("com.threesixteen.app:id/layout_search");
         System.out.println("TC02- Click on search box");
 		Thread.sleep(1000);
         (driver).findElement(By.id("com.threesixteen.app:id/et_search")).sendKeys("BGMI");

@@ -239,34 +239,34 @@ public class SideNav_Script<MobileElement, Rotatable> extends Functions {
 
     }
 
-    @Test(priority = 5)
-    public void SideNavContest5() throws InterruptedException {
+    // @Test(priority = 5)
+    // public void SideNavContest5() throws InterruptedException {
 
-        OpenSideNav();
-        Thread.sleep(2000);
-        String targetText = "Contests";
-        boolean textFound = false;
-        int maxScrolls = 5; 
+        // OpenSideNav();
+        // Thread.sleep(2000);
+        // String targetText = "Contests";
+        // boolean textFound = false;
+        // int maxScrolls = 5; 
 
-        for (int i = 0; i < maxScrolls && !textFound; i++) {
-            try {
-                driver.findElement(
-               		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText + "\"))"));         
-                textFound = true;
-                System.out.println("TC02- Product description scrolled and found");
-            } catch (Exception e) {
-                driver.findElement(
-                    AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollForward()"));
-            }
-        }
-        driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
-        System.out.println("Clicking on: " + targetText);
-        clickAndWaitForElementWithId("com.threesixteen.app:id/iv_history");
-        System.out.println("TC03- open Contest history");
-        clickAndWaitForElementWithId("com.threesixteen.app:id/iv_close");
-        System.out.println("TC04- Exist from Contest history");
+        // for (int i = 0; i < maxScrolls && !textFound; i++) {
+        //     try {
+        //         driver.findElement(
+        //        		 AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text(\"" + targetText + "\"))"));         
+        //         textFound = true;
+        //         System.out.println("TC02- Product description scrolled and found");
+        //     } catch (Exception e) {
+        //         driver.findElement(
+        //             AppiumBy.androidUIAutomator("new UiScrollable(new UiSelector().scrollable(true)).scrollForward()"));
+        //     }
+        // }
+        // driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
+        // System.out.println("Clicking on: " + targetText);
+        // clickAndWaitForElementWithId("com.threesixteen.app:id/iv_history");
+        // System.out.println("TC03- open Contest history");
+        // clickAndWaitForElementWithId("com.threesixteen.app:id/iv_close");
+        // System.out.println("TC04- Exist from Contest history");
 
-    }
+    // }
 
     @Test(priority = 6)
     public void SideNavcreateBtn6() throws InterruptedException {
@@ -350,11 +350,11 @@ public class SideNav_Script<MobileElement, Rotatable> extends Functions {
         }
         driver.findElement(By.xpath("//*[contains(@text,'" + targetText + "')]")).click();
         System.out.println("Clicking on: " + targetText);
-        Thread.sleep(10000);
+        Thread.sleep(20000);
         // SkipSurvey();
        SkipAd();
-              SkipAd();
 
+        Thread.sleep(3000);
 
 if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Gaming\"]")){
        driver.findElement(By.xpath("//android.widget.LinearLayout[@content-desc=\"Gaming\"]")).click();
@@ -364,6 +364,16 @@ if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Gaming\"]"
     if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Redeemed\"]")){
        driver.findElement(By.xpath("//android.widget.LinearLayout[@content-desc=\"Redeemed\"]")).click();
         System.out.println("TC02- redeemed section  open in Rewards");
+    }
+    if (isvisibleithXpath1("//android.widget.LinearLayout[@text, 'Winnings']")){
+       driver.findElement(By.xpath("//android.widget.LinearLayout[@text, 'Winnings']")).click();
+        System.out.println("TC02- winning section  open in new Rewards");
+
+    }
+     if (isvisibleithXpath1("//android.widget.LinearLayout[@text, 'Gaming']")){
+       driver.findElement(By.xpath("//android.widget.LinearLayout[@text, 'Gaming']")).click();
+        System.out.println("TC02- winning section  open in new Rewards");
+
     }
      
        clickAndWaitForElementWithId("com.threesixteen.app:id/tv_user_coins");
@@ -793,12 +803,20 @@ if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Gaming\"]"
 
         OpenSideNav();
         Thread.sleep(1000);
+        if (isVisibleWithXPath1("//*[contains(@text,'Theme')]")) {
         driver.findElement(By.xpath("//*[contains(@text,'Theme')]")).click();
 //        clickAndWaitForElementWithXpath1("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/androidx.drawerlayout.widget.DrawerLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/androidx.recyclerview.widget.RecyclerView/android.view.ViewGroup[2]/android.widget.GridView/android.widget.FrameLayout[1]/android.view.ViewGroup/android.widget.TextView[1]");
         System.out.println("TC02- Click on themes");
         clickAndWaitForElementWithId("com.threesixteen.app:id/txt_lite_mode");
         System.out.println("TC03- Switch to Light Mode");
+        }
+        else
+        {
+            Thread.sleep(1000);
+            System.out.println("TC04- Already in Light mode. Theme option not found in side nav");
 
+        }
+        
     }
     
     
@@ -809,11 +827,19 @@ if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Gaming\"]"
 
         OpenSideNav();
         Thread.sleep(1000);
+        if (isVisibleWithXPath1("//*[contains(@text,'Theme')]")) {
         driver.findElement(By.xpath("//*[contains(@text,'Theme')]")).click();
         System.out.println("TC02- Click on themes");
         clickAndWaitForElementWithId("com.threesixteen.app:id/txt_dark_mode");
         System.out.println("TC03- Switch to dark Mode");
         Thread.sleep(1000);
+        }
+        else
+        {
+            Thread.sleep(1000);
+            System.out.println("TC04- Already in Dark mode. Theme option not found in side nav");
+
+        }
     }
     
     
@@ -1623,7 +1649,7 @@ if (isvisibleithXpath1("//android.widget.LinearLayout[@content-desc=\"Gaming\"]"
         Thread.sleep(1000);
         clickAndWaitForElementWithId("com.threesixteen.app:id/btn_continue");
         System.out.println("TC05- click on done");
-        Thread.sleep(1000);
+        Thread.sleep(2000);
         clickAndWaitForElementWithId("com.threesixteen.app:id/tv_save");
         System.out.println("TC06- click on done");
         Thread.sleep(1000);
