@@ -1023,6 +1023,12 @@ public static void TabSwitch() throws InterruptedException {
     for (int i = 1; i <= 5; i++) {
                     SkipCollectCoinBottomSheet();
 
+                      clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Home\"]");
+                System.out.println("home tab clicked");
+            
+                Thread.sleep(1000);
+                    SkipCollectCoinBottomSheet();
+
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Reels\"]");
                 System.out.println("reel tab clicked");
             
@@ -1037,12 +1043,13 @@ public static void TabSwitch() throws InterruptedException {
             SkipCollectCoinBottomSheet();
             
             
-                clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Home\"]");
-                System.out.println("home tab clicked");
+                // clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Home\"]");
+                // System.out.println("home tab clicked");
             
-
-                        Thread.sleep(1000);
-                        SkipCollectCoinBottomSheet();
+                // Thread.sleep(1000);
+                //                 driver.navigate().back();
+                //         Thread.sleep(1000);
+                         SkipCollectCoinBottomSheet();
 
            
                 clickAndWaitForElementWithXpath1("//android.view.View[@content-desc=\"Explore\"]");
@@ -1165,7 +1172,7 @@ else
 
 
 public static void ExoRotate() throws InterruptedException {
-  for (int i = 1; i <= 2; i++) {
+  for (int i = 1; i <= 3; i++) {
   	
       Thread.sleep(20000);
       clickAndWaitForElementWithId("com.threesixteen.app:id/exo_overlay");
@@ -1960,7 +1967,7 @@ public static void CheckReelProgress() throws InterruptedException {
             caps.setCapability("disableSuppressAccessibilityService", true);
             caps.setCapability("noReset", true);
             caps.setCapability("setWebContentsDebuggingEnabled", true);
-        caps.setCapability("chromedriverExecutable", "/usr/local/bin/chromedriver");
+            caps.setCapability("chromedriverExecutable", "/usr/local/bin/chromedriver");
 
             URL url = new URL("http://127.0.0.1:4723/wd/hub/");
             driver = new AndroidDriver(url, caps); 
@@ -2103,6 +2110,7 @@ if (isVisibleWithId("com.threesixteen.app:id/et_mobile")) {
     public void tearDown() {
         if (driver != null) {
             driver.quit();
+    
         }
     }
 

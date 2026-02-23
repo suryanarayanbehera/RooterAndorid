@@ -67,8 +67,8 @@ public class InAppNotification_Script<MobileElement, Rotatable> extends Function
         OpenNotificationtab();
         clickAndWaitForElementWithXpath1("//android.widget.LinearLayout[@content-desc=\"Updates\"]/android.widget.TextView");
         System.out.println("TC02- Updates tab opened");
-                Thread.sleep(5000);
-        if (isVisibleWithXPath1("com.threesixteen.app:id/imageViewBanner")) {
+                Thread.sleep(1000);
+        if (isVisibleWithId("com.threesixteen.app:id/imageViewBanner")) {
             System.out.println("Banner is visible");
         clickAndWaitForElementWithId("com.threesixteen.app:id/imageViewBanner");
         System.out.println("TC10- First banner from Updates tab opened");

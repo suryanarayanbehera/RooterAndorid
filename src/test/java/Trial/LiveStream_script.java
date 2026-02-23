@@ -23,11 +23,13 @@ public class LiveStream_script extends Functions {
 
     @Test(priority = 1, alwaysRun = true)
      public void LiveMiniplayertabswittch1() throws InterruptedException {
+
           OpenLivetStream();
          Thread.sleep(1000);
         driver.navigate().back();
          Thread.sleep(1000);
         driver.navigate().back();
+               
         System.out.println("TC09- Player switch to mini player");
         Thread.sleep(1000);
         if (isVisibleWithXPath1("//*[contains(@text,'Continue Watching')]")) {
@@ -1120,7 +1122,7 @@ public class LiveStream_script extends Functions {
         //  System.out.println("TC02- opened stream");
         //  SkipSurvey();
         //  }
-        Thread.sleep(7000);
+        Thread.sleep(20000);
         driver.navigate().back();
         Thread.sleep(1000);
         clickAndWaitForElementWithId("com.threesixteen.app:id/miniPlayerPlayPause");

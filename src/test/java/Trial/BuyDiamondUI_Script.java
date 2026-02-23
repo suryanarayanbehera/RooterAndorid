@@ -446,10 +446,10 @@ public class BuyDiamondUI_Script<MobileElement, Rotatable>  extends Functions{
 	        System.out.println("Clicking on: " + targetText);
 		Thread.sleep(1000);
 
-	    	 String targetText1 = "6100";
+	    	 String targetText1 = "600";
 	        boolean textFound1 = false;
 	        int maxScrolls1 = 5; 
-	        WebDriverWait loopWait10 = new WebDriverWait(driver, Duration.ofSeconds(1));
+	        WebDriverWait loopWait10 = new WebDriverWait(driver, Duration.ofSeconds(5));
 
 	        for (int i = 0; i < maxScrolls1 && !textFound1; i++) {
 	            try {

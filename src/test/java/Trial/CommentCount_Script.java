@@ -47,9 +47,13 @@ public class CommentCount_Script<MobileElement, Rotatable> extends Functions {
                 clickAndWaitForElementWithId("com.threesixteen.app:id/iv_post");
                 System.out.println("TC08- Comment on Reel Done");
                 Thread.sleep(1000);
+    //             driver.navigate().back();
+    //             clickAndWaitForElementWithId("com.threesixteen.app:id/iv_comment");
+    //    System.out.println("TC02- Opened the comment section.again ....");
+    //    Thread.sleep(1000);
             }
 
-            Thread.sleep(1000);
+            Thread.sleep(10000);
 
         MobileElement element1 = (MobileElement) driver.findElement(By.xpath("/hierarchy/android.widget.FrameLayout/android.widget.LinearLayout/android.widget.FrameLayout/android.widget.FrameLayout/android.view.ViewGroup/android.view.ViewGroup/android.widget.HorizontalScrollView/android.widget.LinearLayout/android.widget.LinearLayout[2]/android.widget.TextView"));
         String updatedCommentCount = ((WebElement) element1).getText();
